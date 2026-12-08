@@ -238,10 +238,10 @@ export const AboutPage: React.FC<AboutPageProps> = ({ onSelectProject }) => {
             </div>
             <div className="flex items-center gap-2 text-sm font-semibold text-slate-900">
               <span className="w-2.5 h-2.5 rounded-full bg-emerald-500 inline-block" />
-              <span>Available for Full-Time Roles &bull; Immediate</span>
+              <span>Agentic AI Engineer at askgalore.com &bull; Dec 2026 – Present</span>
             </div>
             <p className="text-xs text-slate-600 leading-relaxed">
-              Based in Bhopal, India &bull; Open to Remote Worldwide or On-Site Relocation for senior AI / computer vision engineering positions.
+              Based in Bhopal, India &bull; Currently building autonomous agentic AI systems at askgalore.com while open to technical collaborations and consulting.
             </p>
           </div>
         </div>

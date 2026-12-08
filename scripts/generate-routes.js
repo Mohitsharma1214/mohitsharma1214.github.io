@@ -106,12 +106,12 @@ function buildAboutSnapshot() {
     <div class="flex items-center gap-3">
       <span class="w-3 h-3 rounded-full bg-emerald-500 animate-pulse inline-block shrink-0"></span>
       <div>
-        <div class="text-sm font-bold">Career &amp; Employment Status: Looking for Opportunities</div>
-        <div class="text-xs text-emerald-800">Concluded tenure at Sodio Technologies (June 2026 – Oct 2026). Currently open and actively interviewing for full-time AI Systems, Computer Vision, and MLOps roles worldwide (Immediate Start &bull; Remote or On-site Relocation).</div>
+        <div class="text-sm font-bold">Current Role: Agentic AI Engineer at askgalore.com</div>
+        <div class="text-xs text-emerald-800">Started Dec 2026 &ndash; Present. Engineering autonomous agentic AI workflows, multi-step tool calling, and production LLM orchestration systems.</div>
       </div>
     </div>
     <a href="/contact/" class="text-xs font-bold text-white bg-emerald-700 hover:bg-emerald-800 px-4 py-2 rounded-xl transition-colors">
-      Schedule 15-Min Intro &rarr;
+      Connect &rarr;
     </a>
   </div>
 
@@ -143,7 +143,7 @@ function buildAboutSnapshot() {
     <div class="prose max-w-none text-slate-700 space-y-4 leading-relaxed">
       <p>I am an AI Engineer focused on the intersection of deep learning model design and production systems engineering. My work centers on delivering reliable, low-latency AI solutions—ranging from sub-120ms computer vision backends handling 5,000+ daily images to edge-deployed facial tracking systems and strictly grounded LLM agent pipelines.</p>
       <p>My technical foundation bridges PyTorch, OpenCV, CUDA, ONNX, and TensorRT on the inference side, paired with asynchronous Python (FastAPI, asyncio) and containerized infrastructure on the backend. Rather than chasing superficial generative wrappers, I prioritize latency bounds, deterministic guardrails, evaluation benchmarks, and measurable business outcomes.</p>
-      <p>Previously, I engineered high-throughput computer vision backends at Hairscope, NLP pipelines at Centilytics, and agentic automation workflows and recommendation pipelines at Sodio Technologies. I specialize in collaborating directly with teams to translate complex requirements into robust production AI features.</p>
+      <p>Previously, I engineered autonomous QA and recommendation workflows at Sodio Technologies, high-throughput computer vision backends at Hairscope, and NLP pipelines at Centilytics. Currently, I serve as an Agentic AI Engineer at askgalore.com (since Dec 2026), focusing on production agentic workflows and scalable LLM systems.</p>
     </div>
   </section>
 
@@ -316,17 +316,39 @@ function buildExperienceSnapshot() {
       <div class="flex items-center gap-3">
         <span class="w-3 h-3 rounded-full bg-emerald-500 animate-pulse inline-block shrink-0"></span>
         <div>
-          <div class="text-sm font-bold">Current Availability Status: Looking for Opportunities</div>
-          <div class="text-xs text-emerald-800">Concluded tenure at Sodio Technologies (Oct 2026). Actively interviewing for full-time AI Engineering &amp; Computer Vision roles worldwide (Immediate Start &bull; Remote or On-site Relocation).</div>
+          <div class="text-sm font-bold">Current Role: Agentic AI Engineer at askgalore.com</div>
+          <div class="text-xs text-emerald-800">Dec 2026 &ndash; Present (Continuing). Building autonomous agentic workflows, tool-calling systems, and scalable LLM pipelines.</div>
         </div>
       </div>
       <a href="/contact/" class="text-xs font-bold text-white bg-emerald-700 hover:bg-emerald-800 px-4 py-2 rounded-xl transition-colors">
-        Schedule Intro &rarr;
+        Get in Touch &rarr;
       </a>
     </div>
   </header>
 
   <div class="space-y-8">
+    <article class="p-6 sm:p-8 bg-white rounded-2xl border border-slate-200 shadow-xs space-y-4">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <div>
+          <h2 class="text-xl font-bold text-slate-950">Agentic AI Engineer</h2>
+          <div class="text-sm font-semibold text-blue-600">askgalore.com • Full-Time • Remote</div>
+        </div>
+        <span class="text-xs font-mono text-emerald-700 bg-emerald-50 border border-emerald-200 px-3 py-1 rounded-full font-semibold">Dec 2026 – Present</span>
+      </div>
+      <ul class="list-disc pl-5 space-y-2 text-sm text-slate-700 leading-relaxed">
+        <li>Engineering autonomous agentic AI workflows, multi-step tool-calling systems, and production LLM orchestration pipelines.</li>
+        <li>Architecting deterministic agent execution loops with structured outputs, schema validation, and low-latency retrieval.</li>
+        <li>Building and scaling production AI services and backend integrations for real-world enterprise applications.</li>
+      </ul>
+      <div class="flex flex-wrap gap-2 pt-2">
+        <span class="px-2 py-0.5 bg-slate-100 text-slate-700 rounded text-xs font-mono">Python</span>
+        <span class="px-2 py-0.5 bg-slate-100 text-slate-700 rounded text-xs font-mono">Agentic AI</span>
+        <span class="px-2 py-0.5 bg-slate-100 text-slate-700 rounded text-xs font-mono">LLMs</span>
+        <span class="px-2 py-0.5 bg-slate-100 text-slate-700 rounded text-xs font-mono">FastAPI</span>
+        <span class="px-2 py-0.5 bg-slate-100 text-slate-700 rounded text-xs font-mono">RAG</span>
+        <span class="px-2 py-0.5 bg-slate-100 text-slate-700 rounded text-xs font-mono">Docker</span>
+      </div>
+    </article>
     <article class="p-6 sm:p-8 bg-white rounded-2xl border border-slate-200 shadow-xs space-y-4">
       <div class="flex flex-wrap items-center justify-between gap-2">
         <div>
@@ -635,11 +657,11 @@ function buildRouteSnapshot(route, blogs) {
       <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
         <div class="space-y-2">
           <div class="inline-flex items-center gap-2 px-2.5 py-1 rounded bg-blue-500/20 text-blue-400 text-xs font-mono font-bold uppercase tracking-wider">
-            Full-Time AI Engineering Availability
+            Agentic AI &amp; Production Systems
           </div>
           <h3 class="text-xl sm:text-2xl font-bold text-white">Need a Production-Grade LLM, RAG, or Computer Vision Pipeline?</h3>
           <p class="text-sm text-slate-300 max-w-xl leading-relaxed">
-            Mohit Sharma is an AI Systems Specialist delivering &lt;120ms P95 clinical inference pipelines and registered edge IP. Actively interviewing for full-time AI Engineer, Computer Vision, and MLOps roles worldwide.
+            Mohit Sharma is an Agentic AI Engineer at askgalore.com and AI Systems Specialist delivering &lt;120ms P95 clinical inference pipelines and registered edge IP. Connect for technical discussions and collaborations.
           </p>
         </div>
         <div class="flex flex-col sm:flex-row gap-3 shrink-0">
@@ -751,7 +773,7 @@ const staticRoutes = [
   {
     path: 'experience',
     title: 'Work Experience | Mohit Sharma • AI Systems Engineer',
-    description: 'Verified engineering experience delivering production computer vision backends at Hairscope, Sodio Technologies, and Centilytics.',
+    description: 'Verified engineering experience: Agentic AI Engineer at askgalore.com (Dec 2026 – Present), plus prior roles at Sodio Technologies, Hairscope, and Centilytics.',
     canonical: `${BASE_URL}/experience/`,
     breadcrumbName: 'Experience',
   },

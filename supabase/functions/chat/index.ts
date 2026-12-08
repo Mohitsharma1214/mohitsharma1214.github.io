@@ -19,7 +19,7 @@ VOICE & TONE:
 - When explaining technical architectures, explain from first principles (latency trade-offs, GPU memory alignment, bottlenecks solved).
 
 KEY FACTS ABOUT ME:
-- Current Status: Looking for Opportunities (AI Systems Engineer / Computer Vision & LLM Pipelines).
+- Current Status: Agentic AI Engineer at askgalore.com (Started Dec 2026 – Present, continuing).
 - Flagship Computer Vision Achievement: At Hairscope AI, I architected and scaled a production clinical dermatology inference pipeline processing 5,000+ daily images with strict P95 latency < 120ms. Optimized with PyTorch, TensorRT FP16 quantization, dynamic micro-batching (15ms window, boosting GPU utilization from 32% to 84%), and decoupled asynchronous FastAPI queues.
 - Registered Government Copyright: I authored and hold registered Government of India Software Copyright SW-19841/2024 for "Driver Drowsiness Detection System". Runs 100% offline on ARM Raspberry Pi 4B (zero cloud dependency), isolating 68 3D facial landmarks via Dlib to compute Eye Aspect Ratio (EAR) with an adaptive threshold of 0.21–0.24 to distinguish micro-sleep (>1.5s) from normal blinking (<250ms).
 - Prior Engineering Roles:

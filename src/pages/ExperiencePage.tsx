@@ -63,7 +63,7 @@ export const ExperiencePage: React.FC<ExperiencePageProps> = ({ onSelectProject 
               <Briefcase className="w-5 h-5" />
             </div>
             <div>
-              <div className="text-sm font-bold text-slate-950">3 Organizations</div>
+              <div className="text-sm font-bold text-slate-950">4 Organizations</div>
               <div className="text-xs text-slate-500 font-mono font-medium">Production AI Roles</div>
             </div>
           </div>
@@ -72,8 +72,8 @@ export const ExperiencePage: React.FC<ExperiencePageProps> = ({ onSelectProject 
         {/* Highlights Row */}
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2 border-t border-slate-200">
           <div className="bg-white border border-slate-200 p-4 rounded-xl shadow-xs">
-            <div className="text-[10px] font-mono uppercase text-slate-500 font-semibold">Availability Status</div>
-            <div className="text-sm font-bold text-emerald-700 mt-1">Looking for Opportunities</div>
+            <div className="text-[10px] font-mono uppercase text-slate-500 font-semibold">Current Role</div>
+            <div className="text-sm font-bold text-emerald-700 mt-1">Agentic AI Engineer @ askgalore.com</div>
           </div>
           <div className="bg-white border border-slate-200 p-4 rounded-xl shadow-xs">
             <div className="text-[10px] font-mono uppercase text-slate-500 font-semibold">Specialization</div>

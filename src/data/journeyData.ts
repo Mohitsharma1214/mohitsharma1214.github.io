@@ -253,34 +253,68 @@ export const JOURNEY_MILESTONES: JourneyMilestone[] = [
     ]
   },
   {
+    id: "agentic-ai-askgalore",
+    year: "2026",
+    period: "Dec 2026 – Present",
+    title: "Agentic AI Systems & Production LLM Orchestration",
+    role: "Agentic AI Engineer",
+    organization: "askgalore.com",
+    location: "Remote",
+    category: "agents-recommendation",
+    categoryLabel: "Current Role • Agentic AI",
+    badge: "Current Role",
+    iconName: "Bot",
+    headline: "Engineering production agentic AI systems and autonomous multi-step LLM pipelines at askgalore.com.",
+    story: "Joined askgalore.com in December 2026 as an Agentic AI Engineer, building autonomous agentic workflows, deterministic tool-calling architectures, and scalable LLM orchestration systems for production environments.",
+    engineeringBreakthroughs: [
+      "Autonomous Agentic Workflows: Designing multi-step reasoning and tool-calling agents with reliable state management and execution guardrails.",
+      "Structured Output & Grounded RAG: Enforcing strict schema validation and low-latency retrieval pipelines for production reliability.",
+      "Production AI Infrastructure: Deploying scalable LLM-backed microservices and backend orchestration layers."
+    ],
+    metrics: [
+      { label: "Role", value: "Agentic AI", subtext: "Full-Time at askgalore.com" },
+      { label: "Tenure", value: "Dec 2026+", subtext: "Active & Continuing" },
+      { label: "Focus", value: "LLM Agents", subtext: "Tool calling & orchestration" }
+    ],
+    stack: ["Python", "Agentic AI", "LLMs", "FastAPI", "Tool Calling", "RAG", "Docker"],
+    recruiterValue: {
+      summary: "Currently driving production Agentic AI engineering at askgalore.com, combining deep systems rigor with autonomous LLM orchestration.",
+      competenciesProven: [
+        "Production agentic AI workflows and multi-step orchestration",
+        "Deterministic LLM tool calling and schema guardrails",
+        "End-to-end AI backend engineering"
+      ]
+    }
+  },
+  {
     id: "future-horizon-hiring",
     year: "2027",
     period: "Ongoing (2025 – 2027)",
-    title: "M.Tech in CS & Immediate Candidate Readiness",
+    title: "M.Tech in CS & Distributed AI Systems",
     role: "Master of Technology (Computer Science) Candidate",
     organization: "Rajiv Gandhi Proudyogiki Vishwavidyalaya (RGPV)",
-    location: "Open to Remote Worldwide & On-Site Relocation",
+    location: "India • Remote",
     category: "foundations",
-    categoryLabel: "Current Trajectory & Hiring Readiness",
-    badge: "Available Immediately",
+    categoryLabel: "Academic Research & Growth",
+    badge: "In Progress",
     iconName: "Rocket",
-    headline: "Advancing distributed computing research while actively open to senior AI & vision engineering positions.",
-    story: "Pursuing M.Tech in Computer Science with a focus on distributed machine learning systems and high-throughput inference infrastructure. Ready to immediately step into high-impact engineering teams building real-time vision, edge telematics, or production AI platforms.",
+    headline: "Advancing distributed computing research alongside full-time Agentic AI engineering at askgalore.com.",
+    story: "Pursuing M.Tech in Computer Science with a focus on distributed machine learning systems and high-throughput inference infrastructure while continuing full-time engineering work as an Agentic AI Engineer at askgalore.com.",
     engineeringBreakthroughs: [
       "Distributed AI Research: Investigating multi-node model parallelization and low-overhead model serving architectures.",
-      "Immediate Production Deployment: Ready to contribute from Day 1 with zero ramp-up time on PyTorch, TensorRT, FastAPI, and containerized deployments.",
-      "Flexible Work Model: Available immediately for full-time roles, open to remote worldwide or on-site relocation."
+      "Production Agentic Systems: Applying systems-level rigor to autonomous LLM workflows in live production environments.",
+      "Continuous Technical Growth: Bridging academic distributed systems research with real-world AI deployment."
     ],
     metrics: [
       { label: "Advanced Degree", value: "M.Tech (CS)", subtext: "Distributed ML Systems (2025-27)" },
-      { label: "Availability", value: "Immediate", subtext: "Zero notice period lag" },
-      { label: "Work Model", value: "Remote / Relocate", subtext: "Worldwide flexibility" }
+      { label: "Current Role", value: "askgalore.com", subtext: "Agentic AI Engineer" },
+      { label: "Focus", value: "Agentic & CV", subtext: "Production AI Systems" }
     ],
     stack: ["Distributed Systems", "GPU Clusters", "PyTorch", "TensorRT", "FastAPI", "MLOps", "Production SLAs"],
     recruiterValue: {
-      summary: "A rare combination of rigorous academic credentials (B.Tech + M.Tech in CS), verified Government IP, and commercial track record handling 5,000+ daily production requests at <120ms latency.",
+      summary: "A rare combination of rigorous academic credentials (B.Tech + M.Tech in CS), verified Government IP, and active industry engineering at askgalore.com.",
       competenciesProven: [
-        "Immediate readiness for high-velocity AI product teams",
+        "Active production leadership in Agentic AI",
         "Deep architectural foresight bridging research and infrastructure",
         "Proven commitment to continuous learning and excellence"
       ]

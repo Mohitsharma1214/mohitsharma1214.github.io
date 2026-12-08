@@ -90,7 +90,7 @@ export const Navbar: React.FC = () => {
     { name: 'Home', path: '/', icon: Home, desc: 'Overview & Telemetry' },
     { name: 'About', path: '/about', icon: User, desc: 'Background & Philosophy' },
     { name: 'Projects', path: '/projects', icon: Layers, desc: 'Case Studies & Code' },
-    { name: 'Experience', path: '/experience', icon: Briefcase, desc: 'Sodio, Hairscope, Centilytics' },
+    { name: 'Experience', path: '/experience', icon: Briefcase, desc: 'askgalore, Sodio, Hairscope' },
     { name: 'Skills', path: '/skills', icon: Cpu, desc: 'CV, TensorRT & LLM Stack' },
     { name: 'Blogs', path: '/blogs', icon: BookOpen, desc: 'Systems Notes & Breakdowns' },
     { name: 'Contact', path: '/contact', icon: Mail, desc: 'Inquiries & Discussions' },

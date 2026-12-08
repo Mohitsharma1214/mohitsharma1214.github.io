@@ -98,7 +98,7 @@ export const PERSONAL_INFO = {
   bioParagraphs: [
     "I am an AI Engineer focused on the intersection of deep learning model design and production systems engineering. My work centers on delivering reliable, low-latency AI solutions—ranging from sub-120ms computer vision backends handling 5,000+ daily images to edge-deployed facial tracking systems and strictly grounded LLM agent pipelines.",
     "My technical foundation bridges PyTorch, OpenCV, CUDA, ONNX, and TensorRT on the inference side, paired with asynchronous Python (FastAPI, asyncio) and containerized infrastructure on the backend. Rather than chasing superficial generative wrappers, I prioritize latency bounds, deterministic guardrails, evaluation benchmarks, and measurable business outcomes.",
-    "Previously, I engineered high-throughput computer vision backends at Hairscope, NLP pipelines at Centilytics, and agentic automation workflows and recommendation pipelines at Sodio Technologies. I specialize in collaborating directly with teams to translate complex requirements into robust production AI features."
+    "Previously, I engineered autonomous QA and recommendation workflows at Sodio Technologies, high-throughput computer vision backends at Hairscope, and NLP pipelines at Centilytics. Currently, I serve as an Agentic AI Engineer at askgalore.com (since Dec 2026), focusing on production agentic workflows and scalable LLM systems."
   ]
 };
 
@@ -345,6 +345,19 @@ export const PROJECTS: ProjectCaseStudy[] = [
 ];
 
 export const EXPERIENCES: ExperienceItem[] = [
+  {
+    company: "askgalore.com",
+    role: "Agentic AI Engineer",
+    period: "Dec 2026 – Present",
+    type: "Full-Time",
+    location: "Remote",
+    highlights: [
+      "Engineering autonomous agentic AI workflows, multi-step tool-calling systems, and production LLM orchestration pipelines.",
+      "Architecting deterministic agent execution loops with structured outputs, schema validation, and low-latency retrieval.",
+      "Building and scaling production AI services and backend integrations for real-world enterprise applications."
+    ],
+    technologies: ["Python", "Agentic AI", "LLMs", "FastAPI", "Tool Calling", "RAG", "Docker"]
+  },
   {
     company: "Sodio Technologies",
     role: "AI Developer",

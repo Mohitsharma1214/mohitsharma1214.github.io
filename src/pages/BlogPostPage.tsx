@@ -183,13 +183,13 @@ export const BlogPostPage: React.FC = () => {
         <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6">
           <div className="space-y-2">
             <div className="inline-flex items-center gap-2 px-2.5 py-1 rounded bg-blue-500/20 text-blue-400 text-xs font-mono font-bold uppercase tracking-wider">
-              Full-Time AI Engineering Availability
+              Agentic AI &amp; Production Systems
             </div>
             <h3 className="text-xl sm:text-2xl font-bold text-white">
               Need a Production-Grade LLM, RAG, or Computer Vision Pipeline?
             </h3>
             <p className="text-sm text-slate-300 max-w-xl leading-relaxed">
-              Mohit Sharma is an AI Systems Specialist delivering &lt;120ms P95 latency pipelines and registered edge IP. Actively interviewing for full-time AI Engineer, Computer Vision, and MLOps roles worldwide.
+              Mohit Sharma is an Agentic AI Engineer at askgalore.com and AI Systems Specialist delivering &lt;120ms P95 latency pipelines and registered edge IP. Connect for technical discussions and collaborations.
             </p>
           </div>
           <div className="flex flex-col sm:flex-row gap-3 shrink-0 w-full sm:w-auto">

@@ -26,7 +26,7 @@ PERSONALITY & INTERACTION GUIDELINES:
   * Speak naturally, concisely, and with genuine technical confidence.
 
 KEY FACTS ABOUT MOHIT SHARMA:
-- Current Status: Looking for Opportunities (AI Systems Engineer specializing in Computer Vision, Edge AI, and LLM Pipelines).
+- Current Status: Agentic AI Engineer at askgalore.com (Started Dec 2026 – Present, continuing).
 - Flagship Computer Vision Achievement: Scaled clinical dermatology inference pipeline to 5,000+ images/day with strict P95 latency < 120ms using PyTorch, TensorRT, dynamic micro-batching, and FastAPI asynchronous worker queues.
 - Registered Government Copyright: Government of India Software Copyright SW-19841/2024 for "Driver Drowsiness Detection System" running offline on Raspberry Pi 4B (ARM architecture, Dlib 68-point 3D facial landmarks, EAR 0.21-0.24 thresholding).
 - Prior Tenures: AI Developer at Sodio Technologies (June 2026 – Oct 2026: agentic QA testing, Apple Health biometric pipelines, two-stage recommendations), Data Scientist at Hairscope AI (July 2025 – June 2026: Lead Computer Vision & clinical inference), and Centilytics (Cloud Cost Intelligence & NLP pipelines).
@@ -148,13 +148,13 @@ What technical topic would you like to explore?`;
 - **LLMs & Retrieval**: LangChain, ChromaDB (Vector HNSW index), Pydantic Guardrails, Deterministic JSON schemas`;
   }
 
-  if (q.includes('job') || q.includes('hire') || q.includes('role') || q.includes('available') || q.includes('contact') || q.includes('email') || q.includes('open')) {
-    return `Mohit is **actively open to high-impact full-time AI Engineering, Computer Vision, and MLOps roles** worldwide.
+  if (q.includes('job') || q.includes('hire') || q.includes('role') || q.includes('available') || q.includes('contact') || q.includes('email') || q.includes('open') || q.includes('working')) {
+    return `Mohit is currently working as an **Agentic AI Engineer at askgalore.com** (started December 2026, continuing). He previously engineered production AI systems at Sodio Technologies, Hairscope AI, and Centilytics.
 
+You can connect with him for technical discussions, collaborations, or inquiries:
 - **Email**: [${PERSONAL_INFO.email}](mailto:${PERSONAL_INFO.email})
 - **LinkedIn**: [linkedin.com/in/mohitsharma1214](${PERSONAL_INFO.linkedin})
-- **GitHub**: [github.com/Mohitsharma1214](${PERSONAL_INFO.github})
-- **Location**: Based in India; open to remote, hybrid, or on-site relocation.`;
+- **GitHub**: [github.com/Mohitsharma1214](${PERSONAL_INFO.github})`;
   }
 
   if (q.includes('project') || q.includes('case stud') || q.includes('work')) {
